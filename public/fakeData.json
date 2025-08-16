@@ -1,0 +1,57 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Leica M3 Camera",
+      "description": "A classic 1960s film camera in great condition.",
+      "currentBidPrice": 120.5,
+      "timeLeft": "2h 15m",
+      "bidsCount": 8,
+      "image": "https://i.ibb.co.com/nNrsc5rd/Bid1-min.png"
+    },
+    {
+      "id": 2,
+      "title": "1965 Gibson SG Electric Guitar",
+      "description": "Elegant handcrafted antique clock with brass detailing.",
+      "currentBidPrice": 250.0,
+      "timeLeft": "5h 42m",
+      "bidsCount": 15,
+      "image": "https://i.ibb.co.com/7dWBV1Sw/Bid2-min.png"
+    },
+    {
+      "id": 3,
+      "title": "Apple Macintosh 128K (1984)",
+      "description": "A rare 1920s art deco necklace in pristine condition.",
+      "currentBidPrice": 89.99,
+      "timeLeft": "1d 3h",
+      "bidsCount": 5,
+      "image": "https://i.ibb.co.com/LhJ9QYLG/Bid3-min.png"
+    },
+    {
+      "id": 4,
+      "title": "Rolex Submariner 16610",
+      "description": "Collection of 20 vinyl records from the 70s and 80s.",
+      "currentBidPrice": 175.75,
+      "timeLeft": "3h 30m",
+      "bidsCount": 12,
+      "image": "https://i.ibb.co.com/j9RJZYZy/Bid4-min.png"
+    },
+    {
+      "id": 5,
+      "title": "The Great Gatsby by F. Scott Fitzgerald",
+      "description": "Limited edition retro console, fully working.",
+      "currentBidPrice": 300.0,
+      "timeLeft": "2d 1h",
+      "bidsCount": 20,
+      "image": "https://i.ibb.co.com/PzcfFMp4/Bid5-min.png"
+    },
+    {
+      "id": 6,
+      "title": "Mid-Century Modern Lounge Chair",
+      "description": "Autographed jersey from a famous athlete, with certificate.",
+      "currentBidPrice": 450.0,
+      "timeLeft": "4h 10m",
+      "bidsCount": 25,
+      "image": "https://i.ibb.co.com/NgWD3kG7/Bid6-min.png"
+    }
+  ]
+  
